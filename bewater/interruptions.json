@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T12:06:53.669803",
+  "last_updated": "2026-11-29T13:04:33.857546",
   "count": 2,
   "interruptions": [
     {
@@ -18,8 +18,7 @@
       "start_datetime": "29/11/2026 11:10",
       "restoration_datetime": "29/11/2026 15:30",
       "last_updated": "29/11/2026 11:22",
-      "affected_streets": "Rua São João- Caxarias; Rua Bombeiros Voluntários- Caxarias",
-      "discovered_at": "29/11/2026 12:06"
+      "affected_streets": "Rua São João- Caxarias; Rua Bombeiros Voluntários- Caxarias"
     }
   ]
 }
