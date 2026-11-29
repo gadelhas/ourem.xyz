@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T17:04:05.479018",
-  "count": 1,
+  "last_updated": "2026-11-29T18:05:37.523843",
+  "count": 2,
   "interruptions": [
     {
       "id": "9818",
@@ -10,6 +10,16 @@
       "restoration_datetime": "04/12/2026 13:00",
       "last_updated": "27/11/2026 12:17",
       "affected_streets": "Rua Francisco Sá Carneiro- Vale do Freixo; Rua Castanheiros- Vale do Freixo; Rua Vagueira- Vale do Freixo"
+    },
+    {
+      "id": "9824",
+      "type": "Não Programada",
+      "location": "Estrada Moinho da Areia- Seiça",
+      "start_datetime": "29/11/2026 17:25",
+      "restoration_datetime": "30/11/2026 10:00",
+      "last_updated": "29/11/2026 17:43",
+      "affected_streets": "Estrada Moinho da Areia- Seiça e ruas adjacentes",
+      "discovered_at": "29/11/2026 18:05"
     }
   ]
 }
