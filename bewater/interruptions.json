@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01T10:07:07.317498",
-  "count": 1,
+  "last_updated": "2026-12-01T11:06:27.919822",
+  "count": 2,
   "interruptions": [
     {
       "id": "9818",
@@ -10,6 +10,16 @@
       "restoration_datetime": "04/12/2026 13:00",
       "last_updated": "27/11/2026 12:17",
       "affected_streets": "Rua Francisco Sá Carneiro- Vale do Freixo; Rua Castanheiros- Vale do Freixo; Rua Vagueira- Vale do Freixo"
+    },
+    {
+      "id": "9825",
+      "type": "Não Programada",
+      "location": "Cisterna",
+      "start_datetime": "01/12/2026 10:00",
+      "restoration_datetime": "01/12/2026 13:00",
+      "last_updated": "01/12/2026 10:07",
+      "affected_streets": "Cisterna",
+      "discovered_at": "01/12/2026 11:06"
     }
   ]
 }
