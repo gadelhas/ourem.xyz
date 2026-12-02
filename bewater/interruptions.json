@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T16:07:16.544481",
+  "last_updated": "2026-12-02T17:06:17.146077",
   "count": 2,
   "interruptions": [
     {
@@ -18,8 +18,7 @@
       "start_datetime": "02/12/2026 15:25",
       "restoration_datetime": "02/12/2026 21:00",
       "last_updated": "02/12/2026 15:25",
-      "affected_streets": "Rua Calços- Atouguia; Alvega; São Sebastião; Estrada Fátima- Casal Novo e ruas adjacentes",
-      "discovered_at": "02/12/2026 16:07"
+      "affected_streets": "Rua Calços- Atouguia; Alvega; São Sebastião; Estrada Fátima- Casal Novo e ruas adjacentes"
     }
   ]
 }
