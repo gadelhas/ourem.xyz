@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T18:07:20.325536",
+  "last_updated": "2026-12-03T19:04:51.033915",
   "count": 2,
   "interruptions": [
     {
@@ -18,8 +18,7 @@
       "start_datetime": "09/12/2026 09:30",
       "restoration_datetime": "09/12/2026 13:30",
       "last_updated": "03/12/2026 17:08",
-      "affected_streets": "Coucões; Freiria; Vale do Freixo; Pinhais Novos; Costa; Sesmarias; Cumieira; Lagoa da Pedra; Vale da Joana",
-      "discovered_at": "03/12/2026 18:07"
+      "affected_streets": "Coucões; Freiria; Vale do Freixo; Pinhais Novos; Costa; Sesmarias; Cumieira; Lagoa da Pedra; Vale da Joana"
     }
   ]
 }
