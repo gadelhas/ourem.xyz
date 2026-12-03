@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-03T14:07:07.920705",
+  "last_updated": "2026-12-03T15:06:41.892539",
   "count": 1,
   "interruptions": [
     {
       "id": "9818",
       "type": "Programada",
       "location": "Rua Francisco Sá Carneiro- Vale do Freixo",
-      "start_datetime": "04/12/2026 09:00",
-      "restoration_datetime": "04/12/2026 13:00",
-      "last_updated": "27/11/2026 12:17",
+      "start_datetime": "10/12/2026 09:00",
+      "restoration_datetime": "10/12/2026 13:00",
+      "last_updated": "03/12/2026 14:27",
       "affected_streets": "Rua Francisco Sá Carneiro- Vale do Freixo; Rua Castanheiros- Vale do Freixo; Rua Vagueira- Vale do Freixo"
     }
   ]
