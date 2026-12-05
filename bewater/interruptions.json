@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T09:04:44.038866",
+  "last_updated": "2026-12-05T10:04:59.968142",
   "count": 3,
   "interruptions": [
     {
@@ -27,8 +27,7 @@
       "start_datetime": "05/12/2026 08:55",
       "restoration_datetime": "05/12/2026 12:55",
       "last_updated": "05/12/2026 08:55",
-      "affected_streets": "Mata",
-      "discovered_at": "05/12/2026 09:04"
+      "affected_streets": "Mata"
     }
   ]
 }
