@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T10:05:15.827789",
+  "last_updated": "2026-12-07T11:05:07.237277",
   "count": 3,
   "interruptions": [
     {
@@ -27,8 +27,7 @@
       "start_datetime": "07/12/2026 09:30",
       "restoration_datetime": "07/12/2026 12:00",
       "last_updated": "07/12/2026 09:59",
-      "affected_streets": "Rua Nossa Senhora da Graça- Sobral; Travessa Nossa Senhora da Graça- Sobral e ruas adjacentes",
-      "discovered_at": "07/12/2026 10:05"
+      "affected_streets": "Rua Nossa Senhora da Graça- Sobral; Travessa Nossa Senhora da Graça- Sobral e ruas adjacentes"
     }
   ]
 }
