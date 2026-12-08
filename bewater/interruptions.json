@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T14:05:13.694461",
-  "count": 3,
+  "last_updated": "2026-12-08T15:04:59.684060",
+  "count": 2,
   "interruptions": [
     {
       "id": "9818",
@@ -19,15 +19,6 @@
       "restoration_datetime": "09/12/2026 13:30",
       "last_updated": "03/12/2026 17:08",
       "affected_streets": "Coucões; Freiria; Vale do Freixo; Pinhais Novos; Costa; Sesmarias; Cumieira; Lagoa da Pedra; Vale da Joana"
-    },
-    {
-      "id": "9832",
-      "type": "Não Programada",
-      "location": "Cisterna",
-      "start_datetime": "08/12/2026 08:50",
-      "restoration_datetime": "08/12/2026 14:50",
-      "last_updated": "08/12/2026 08:50",
-      "affected_streets": "Cisterna"
     }
   ]
 }
