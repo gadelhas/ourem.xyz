@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T09:05:50.697564",
+  "last_updated": "2026-12-08T10:05:12.590473",
   "count": 3,
   "interruptions": [
     {
@@ -27,8 +27,7 @@
       "start_datetime": "08/12/2026 08:50",
       "restoration_datetime": "08/12/2026 14:50",
       "last_updated": "08/12/2026 08:50",
-      "affected_streets": "Cisterna",
-      "discovered_at": "08/12/2026 09:05"
+      "affected_streets": "Cisterna"
     }
   ]
 }
