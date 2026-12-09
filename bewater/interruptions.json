@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T13:06:04.466720",
-  "count": 3,
+  "last_updated": "2026-12-09T14:06:33.618075",
+  "count": 2,
   "interruptions": [
     {
       "id": "9818",
@@ -18,17 +18,7 @@
       "start_datetime": "09/12/2026 12:00",
       "restoration_datetime": "09/12/2026 15:00",
       "last_updated": "09/12/2026 12:15",
-      "affected_streets": "Rua Pinhal- Cisterna",
-      "discovered_at": "09/12/2026 13:06"
-    },
-    {
-      "id": "9828",
-      "type": "Programada",
-      "location": "Coucões",
-      "start_datetime": "09/12/2026 09:30",
-      "restoration_datetime": "09/12/2026 13:30",
-      "last_updated": "03/12/2026 17:08",
-      "affected_streets": "Coucões; Freiria; Vale do Freixo; Pinhais Novos; Costa; Sesmarias; Cumieira; Lagoa da Pedra; Vale da Joana"
+      "affected_streets": "Rua Pinhal- Cisterna"
     }
   ]
 }
