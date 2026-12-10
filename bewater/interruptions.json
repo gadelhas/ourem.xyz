@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T13:06:14.659856",
+  "last_updated": "2026-12-10T14:06:22.103312",
   "count": 1,
   "interruptions": [
     {
@@ -9,8 +9,7 @@
       "start_datetime": "10/12/2026 12:00",
       "restoration_datetime": "10/12/2026 16:00",
       "last_updated": "10/12/2026 12:11",
-      "affected_streets": "Rua Principal- Casal dos Secos; Sandoeira; Formigais; Rio de Couros e ruas adjacentes",
-      "discovered_at": "10/12/2026 13:06"
+      "affected_streets": "Rua Principal- Casal dos Secos; Sandoeira; Formigais; Rio de Couros e ruas adjacentes"
     }
   ]
 }
