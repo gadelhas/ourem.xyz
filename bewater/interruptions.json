@@ -1,15 +1,5 @@
 {
-  "last_updated": "2026-12-10T20:05:41.284773",
-  "count": 1,
-  "interruptions": [
-    {
-      "id": "9838",
-      "type": "Não Programada",
-      "location": "Peras Ruivas",
-      "start_datetime": "10/12/2026 14:40",
-      "restoration_datetime": "10/12/2026 21:00",
-      "last_updated": "10/12/2026 15:36",
-      "affected_streets": "Peras Ruivas"
-    }
-  ]
+  "last_updated": "2026-12-10T21:05:32.192121",
+  "count": 0,
+  "interruptions": []
 }
