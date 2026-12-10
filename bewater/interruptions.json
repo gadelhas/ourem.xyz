@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10T02:09:01.736458",
-  "count": 1,
+  "last_updated": "2026-12-10T03:07:29.412680",
+  "count": 2,
   "interruptions": [
     {
       "id": "9818",
@@ -10,6 +10,16 @@
       "restoration_datetime": "10/12/2026 13:00",
       "last_updated": "03/12/2026 14:27",
       "affected_streets": "Rua Francisco Sá Carneiro- Vale do Freixo; Rua Castanheiros- Vale do Freixo; Rua Vagueira- Vale do Freixo"
+    },
+    {
+      "id": "9836",
+      "type": "Não Programada",
+      "location": "Casaria",
+      "start_datetime": "10/12/2026 02:15",
+      "restoration_datetime": "10/12/2026 10:00",
+      "last_updated": "10/12/2026 02:36",
+      "affected_streets": "Casaria",
+      "discovered_at": "10/12/2026 03:07"
     }
   ]
 }
