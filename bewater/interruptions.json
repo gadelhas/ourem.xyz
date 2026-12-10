@@ -1,15 +1,26 @@
 {
-  "last_updated": "2026-12-10T15:05:58.214031",
-  "count": 1,
+  "last_updated": "2026-12-10T16:06:01.954978",
+  "count": 2,
   "interruptions": [
     {
-      "id": "9837",
+      "id": "9838",
       "type": "Não Programada",
-      "location": "Rua Principal- Casal dos Secos",
-      "start_datetime": "10/12/2026 12:00",
-      "restoration_datetime": "10/12/2026 16:00",
-      "last_updated": "10/12/2026 12:11",
-      "affected_streets": "Rua Principal- Casal dos Secos; Sandoeira; Formigais; Rio de Couros e ruas adjacentes"
+      "location": "Peras Ruivas",
+      "start_datetime": "10/12/2026 14:40",
+      "restoration_datetime": "10/12/2026 21:00",
+      "last_updated": "10/12/2026 15:36",
+      "affected_streets": "Peras Ruivas",
+      "discovered_at": "10/12/2026 16:06"
+    },
+    {
+      "id": "9839",
+      "type": "Não Programada",
+      "location": "Estrada Fátima- São Sebastião",
+      "start_datetime": "10/12/2026 15:25",
+      "restoration_datetime": "10/12/2026 17:00",
+      "last_updated": "10/12/2026 15:42",
+      "affected_streets": "Estrada Fátima- São Sebastião",
+      "discovered_at": "10/12/2026 16:06"
     }
   ]
 }
