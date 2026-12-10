@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T03:07:29.412680",
+  "last_updated": "2026-12-10T04:07:03.627728",
   "count": 2,
   "interruptions": [
     {
@@ -18,8 +18,7 @@
       "start_datetime": "10/12/2026 02:15",
       "restoration_datetime": "10/12/2026 10:00",
       "last_updated": "10/12/2026 02:36",
-      "affected_streets": "Casaria",
-      "discovered_at": "10/12/2026 03:07"
+      "affected_streets": "Casaria"
     }
   ]
 }
