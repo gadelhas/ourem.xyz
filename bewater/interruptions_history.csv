@@ -616,3 +616,5 @@ id,type,location,start_datetime,restoration_datetime,last_updated,affected_stree
 9837,Não Programada,Rua Principal- Casal dos Secos,10/12/2026 12:00,10/12/2026 16:00,10/12/2026 12:11,Rua Principal- Casal dos Secos; Sandoeira; Formigais; Rio de Couros e ruas adjacentes,10/12/2026 13:06
 9838,Não Programada,Peras Ruivas,10/12/2026 14:40,10/12/2026 21:00,10/12/2026 15:36,Peras Ruivas,10/12/2026 16:06
 9839,Não Programada,Estrada Fátima- São Sebastião,10/12/2026 15:25,10/12/2026 17:00,10/12/2026 15:42,Estrada Fátima- São Sebastião,10/12/2026 16:06
+9841,Programada,Rua Escola - Peras Ruivas,15/12/2026 09:30,15/12/2026 13:00,11/12/2026 15:27,Rua Escola - Peras Ruivas e ruas adjacentes,11/12/2026 16:06
+9840,Não Programada,Sobral,11/12/2026 15:25,11/12/2026 20:30,11/12/2026 15:22,Sobral,11/12/2026 16:06
