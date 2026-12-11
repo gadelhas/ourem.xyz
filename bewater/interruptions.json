@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T16:06:22.145077",
+  "last_updated": "2026-12-11T17:05:18.831628",
   "count": 2,
   "interruptions": [
     {
@@ -9,8 +9,7 @@
       "start_datetime": "15/12/2026 09:30",
       "restoration_datetime": "15/12/2026 13:00",
       "last_updated": "11/12/2026 15:27",
-      "affected_streets": "Rua Escola - Peras Ruivas e ruas adjacentes",
-      "discovered_at": "11/12/2026 16:06"
+      "affected_streets": "Rua Escola - Peras Ruivas e ruas adjacentes"
     },
     {
       "id": "9840",
@@ -19,8 +18,7 @@
       "start_datetime": "11/12/2026 15:25",
       "restoration_datetime": "11/12/2026 20:30",
       "last_updated": "11/12/2026 15:22",
-      "affected_streets": "Sobral",
-      "discovered_at": "11/12/2026 16:06"
+      "affected_streets": "Sobral"
     }
   ]
 }
