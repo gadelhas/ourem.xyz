@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11T20:05:44.604561",
-  "count": 2,
+  "last_updated": "2026-12-11T21:05:22.556138",
+  "count": 1,
   "interruptions": [
     {
       "id": "9841",
@@ -10,15 +10,6 @@
       "restoration_datetime": "15/12/2026 13:00",
       "last_updated": "11/12/2026 15:27",
       "affected_streets": "Rua Escola - Peras Ruivas e ruas adjacentes"
-    },
-    {
-      "id": "9840",
-      "type": "Não Programada",
-      "location": "Sobral",
-      "start_datetime": "11/12/2026 15:25",
-      "restoration_datetime": "11/12/2026 20:30",
-      "last_updated": "11/12/2026 15:22",
-      "affected_streets": "Sobral"
     }
   ]
 }
