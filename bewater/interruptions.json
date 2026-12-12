@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T08:07:42.165003",
-  "count": 1,
+  "last_updated": "2026-12-12T09:05:47.935127",
+  "count": 2,
   "interruptions": [
     {
       "id": "9841",
@@ -10,6 +10,16 @@
       "restoration_datetime": "15/12/2026 13:00",
       "last_updated": "11/12/2026 15:27",
       "affected_streets": "Rua Escola - Peras Ruivas e ruas adjacentes"
+    },
+    {
+      "id": "9842",
+      "type": "Não Programada",
+      "location": "Rua Alvaro Teles - Alburitel",
+      "start_datetime": "12/12/2026 10:00",
+      "restoration_datetime": "12/12/2026 13:00",
+      "last_updated": "12/12/2026 09:03",
+      "affected_streets": "Rua Alvaro Teles - Alburitel e ruas adjacentes",
+      "discovered_at": "12/12/2026 09:05"
     }
   ]
 }
