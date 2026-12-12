@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T09:05:47.935127",
+  "last_updated": "2026-12-12T10:05:19.464789",
   "count": 2,
   "interruptions": [
     {
@@ -18,8 +18,7 @@
       "start_datetime": "12/12/2026 10:00",
       "restoration_datetime": "12/12/2026 13:00",
       "last_updated": "12/12/2026 09:03",
-      "affected_streets": "Rua Alvaro Teles - Alburitel e ruas adjacentes",
-      "discovered_at": "12/12/2026 09:05"
+      "affected_streets": "Rua Alvaro Teles - Alburitel e ruas adjacentes"
     }
   ]
 }
