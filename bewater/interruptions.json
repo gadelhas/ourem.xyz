@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T19:05:08.145927",
+  "last_updated": "2026-12-14T20:05:59.091360",
   "count": 2,
   "interruptions": [
     {
@@ -12,13 +12,14 @@
       "affected_streets": "Rua Escola - Peras Ruivas e ruas adjacentes"
     },
     {
-      "id": "9844",
+      "id": "9845",
       "type": "Não Programada",
-      "location": "Rua Outeiro - Cercal",
-      "start_datetime": "14/12/2026 15:30",
-      "restoration_datetime": "14/12/2026 19:30",
-      "last_updated": "14/12/2026 15:25",
-      "affected_streets": "Rua Outeiro - Cercal e ruas adjacentes"
+      "location": "Cercal",
+      "start_datetime": "14/12/2026 17:25",
+      "restoration_datetime": "14/12/2026 22:30",
+      "last_updated": "14/12/2026 19:05",
+      "affected_streets": "Cercal",
+      "discovered_at": "14/12/2026 20:05"
     }
   ]
 }
