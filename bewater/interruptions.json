@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T16:06:41.075241",
+  "last_updated": "2026-12-14T17:05:31.118795",
   "count": 2,
   "interruptions": [
     {
@@ -18,8 +18,7 @@
       "start_datetime": "14/12/2026 15:30",
       "restoration_datetime": "14/12/2026 19:30",
       "last_updated": "14/12/2026 15:25",
-      "affected_streets": "Rua Outeiro - Cercal e ruas adjacentes",
-      "discovered_at": "14/12/2026 16:06"
+      "affected_streets": "Rua Outeiro - Cercal e ruas adjacentes"
     }
   ]
 }
