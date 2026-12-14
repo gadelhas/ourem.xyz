@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T20:05:59.091360",
+  "last_updated": "2026-12-14T21:05:45.919380",
   "count": 2,
   "interruptions": [
     {
@@ -18,8 +18,7 @@
       "start_datetime": "14/12/2026 17:25",
       "restoration_datetime": "14/12/2026 22:30",
       "last_updated": "14/12/2026 19:05",
-      "affected_streets": "Cercal",
-      "discovered_at": "14/12/2026 20:05"
+      "affected_streets": "Cercal"
     }
   ]
 }
