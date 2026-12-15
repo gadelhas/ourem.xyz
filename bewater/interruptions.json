@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T18:07:48.056988",
+  "last_updated": "2026-12-15T19:05:17.739439",
   "count": 1,
   "interruptions": [
     {
@@ -9,8 +9,7 @@
       "start_datetime": "17/12/2026 09:00",
       "restoration_datetime": "17/12/2026 14:00",
       "last_updated": "15/12/2026 17:37",
-      "affected_streets": "Sobral",
-      "discovered_at": "15/12/2026 18:07"
+      "affected_streets": "Sobral"
     }
   ]
 }
