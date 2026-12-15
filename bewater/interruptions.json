@@ -1,15 +1,5 @@
 {
-  "last_updated": "2026-12-15T12:08:10.570581",
-  "count": 1,
-  "interruptions": [
-    {
-      "id": "9841",
-      "type": "Programada",
-      "location": "Rua Escola - Peras Ruivas",
-      "start_datetime": "15/12/2026 09:30",
-      "restoration_datetime": "15/12/2026 13:00",
-      "last_updated": "11/12/2026 15:27",
-      "affected_streets": "Rua Escola - Peras Ruivas e ruas adjacentes"
-    }
-  ]
+  "last_updated": "2026-12-15T13:05:51.462845",
+  "count": 0,
+  "interruptions": []
 }
