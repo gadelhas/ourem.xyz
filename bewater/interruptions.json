@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T00:15:40.834665",
+  "last_updated": "2026-12-15T01:10:17.972507",
   "count": 2,
   "interruptions": [
     {
@@ -18,8 +18,7 @@
       "start_datetime": "14/12/2026 22:20",
       "restoration_datetime": "15/12/2026 10:20",
       "last_updated": "14/12/2026 23:46",
-      "affected_streets": "Cacinheira; Rua Santo António- Cacinheira e ruas adjacentes",
-      "discovered_at": "15/12/2026 00:15"
+      "affected_streets": "Cacinheira; Rua Santo António- Cacinheira e ruas adjacentes"
     }
   ]
 }
