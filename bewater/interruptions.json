@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T15:04:19.791037",
+  "last_updated": "2026-12-16T16:04:13.598956",
   "count": 2,
   "interruptions": [
     {
@@ -12,13 +12,14 @@
       "affected_streets": "Sobral"
     },
     {
-      "id": "9848",
+      "id": "9849",
       "type": "Não Programada",
-      "location": "Casal de Baixo",
-      "start_datetime": "16/12/2026 11:00",
-      "restoration_datetime": "16/12/2026 16:00",
-      "last_updated": "16/12/2026 11:13",
-      "affected_streets": "Casal de Baixo; Sandoeira; Soalheira; Formigais; Porto Velho; Agroal; Botelha; Palmaria"
+      "location": "Estrada Nacional 349- Lagoa Furadouro",
+      "start_datetime": "16/12/2026 15:30",
+      "restoration_datetime": "16/12/2026 20:00",
+      "last_updated": "16/12/2026 15:47",
+      "affected_streets": "Estrada Nacional 349- Lagoa Furadouro",
+      "discovered_at": "16/12/2026 16:04"
     }
   ]
 }
