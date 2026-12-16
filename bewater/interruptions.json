@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T12:06:35.158602",
+  "last_updated": "2026-12-16T13:04:35.780174",
   "count": 2,
   "interruptions": [
     {
@@ -18,8 +18,7 @@
       "start_datetime": "16/12/2026 11:00",
       "restoration_datetime": "16/12/2026 16:00",
       "last_updated": "16/12/2026 11:13",
-      "affected_streets": "Casal de Baixo; Sandoeira; Soalheira; Formigais; Porto Velho; Agroal; Botelha; Palmaria",
-      "discovered_at": "16/12/2026 12:06"
+      "affected_streets": "Casal de Baixo; Sandoeira; Soalheira; Formigais; Porto Velho; Agroal; Botelha; Palmaria"
     }
   ]
 }
