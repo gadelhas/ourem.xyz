@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T16:04:13.598956",
+  "last_updated": "2026-12-16T17:03:51.666912",
   "count": 2,
   "interruptions": [
     {
@@ -18,8 +18,7 @@
       "start_datetime": "16/12/2026 15:30",
       "restoration_datetime": "16/12/2026 20:00",
       "last_updated": "16/12/2026 15:47",
-      "affected_streets": "Estrada Nacional 349- Lagoa Furadouro",
-      "discovered_at": "16/12/2026 16:04"
+      "affected_streets": "Estrada Nacional 349- Lagoa Furadouro"
     }
   ]
 }
