@@ -1,15 +1,5 @@
 {
-  "last_updated": "2026-12-17T13:04:05.613579",
-  "count": 1,
-  "interruptions": [
-    {
-      "id": "9847",
-      "type": "Programada",
-      "location": "Sobral",
-      "start_datetime": "17/12/2026 09:00",
-      "restoration_datetime": "17/12/2026 14:00",
-      "last_updated": "15/12/2026 17:37",
-      "affected_streets": "Sobral"
-    }
-  ]
+  "last_updated": "2026-12-17T14:04:13.805903",
+  "count": 0,
+  "interruptions": []
 }
