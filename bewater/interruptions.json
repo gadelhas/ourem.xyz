@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T11:04:00.692352",
+  "last_updated": "2026-12-17T12:05:36.464566",
   "count": 2,
   "interruptions": [
     {
@@ -12,13 +12,14 @@
       "affected_streets": "Sobral"
     },
     {
-      "id": "9850",
+      "id": "9851",
       "type": "Não Programada",
-      "location": "Sobral",
-      "start_datetime": "17/12/2026 07:10",
-      "restoration_datetime": "17/12/2026 11:10",
-      "last_updated": "17/12/2026 07:18",
-      "affected_streets": "Sobral"
+      "location": "Carvalhal de Cima",
+      "start_datetime": "17/12/2026 11:05",
+      "restoration_datetime": "17/12/2026 13:00",
+      "last_updated": "17/12/2026 11:12",
+      "affected_streets": "Carvalhal de Cima; Carvalhal do Meio; Carvalhal de Baixo",
+      "discovered_at": "17/12/2026 12:05"
     }
   ]
 }
