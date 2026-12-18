@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T09:05:17.933299",
+  "last_updated": "2026-12-18T10:04:03.615592",
   "count": 1,
   "interruptions": [
     {
@@ -9,8 +9,7 @@
       "start_datetime": "18/12/2026 09:00",
       "restoration_datetime": "18/12/2026 10:45",
       "last_updated": "18/12/2026 08:46",
-      "affected_streets": "Rua Escola- Pinhel e ruas adjacentes",
-      "discovered_at": "18/12/2026 09:05"
+      "affected_streets": "Rua Escola- Pinhel e ruas adjacentes"
     }
   ]
 }
