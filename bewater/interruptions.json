@@ -1,15 +1,5 @@
 {
-  "last_updated": "2026-12-18T10:04:03.615592",
-  "count": 1,
-  "interruptions": [
-    {
-      "id": "9852",
-      "type": "Não Programada",
-      "location": "Rua Escola- Pinhel",
-      "start_datetime": "18/12/2026 09:00",
-      "restoration_datetime": "18/12/2026 10:45",
-      "last_updated": "18/12/2026 08:46",
-      "affected_streets": "Rua Escola- Pinhel e ruas adjacentes"
-    }
-  ]
+  "last_updated": "2026-12-18T11:04:13.146797",
+  "count": 0,
+  "interruptions": []
 }
