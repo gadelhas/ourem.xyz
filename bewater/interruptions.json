@@ -1,15 +1,5 @@
 {
-  "last_updated": "2026-12-20T14:06:30.282903",
-  "count": 1,
-  "interruptions": [
-    {
-      "id": "9854",
-      "type": "Não Programada",
-      "location": "Rua Centro Saúde- Lourinha",
-      "start_datetime": "20/12/2026 09:40",
-      "restoration_datetime": "20/12/2026 15:00",
-      "last_updated": "20/12/2026 09:17",
-      "affected_streets": "Rua Centro Saúde- Lourinha e ruas adjacentes"
-    }
-  ]
+  "last_updated": "2026-12-20T15:03:51.520600",
+  "count": 0,
+  "interruptions": []
 }
