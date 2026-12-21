@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T16:04:47.503792",
+  "last_updated": "2026-12-21T17:03:58.029719",
   "count": 1,
   "interruptions": [
     {
@@ -9,8 +9,7 @@
       "start_datetime": "21/12/2026 15:50",
       "restoration_datetime": "21/12/2026 17:45",
       "last_updated": "21/12/2026 15:56",
-      "affected_streets": "Outeiro do Murtal",
-      "discovered_at": "21/12/2026 16:04"
+      "affected_streets": "Outeiro do Murtal"
     }
   ]
 }
