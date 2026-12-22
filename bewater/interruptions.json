@@ -1,15 +1,5 @@
 {
-  "last_updated": "2026-12-21T23:04:04.827065",
-  "count": 1,
-  "interruptions": [
-    {
-      "id": "9904",
-      "type": "Não Programada",
-      "location": "Rua Alto- Arieiro",
-      "start_datetime": "21/12/2026 21:00",
-      "restoration_datetime": "22/12/2026 00:00",
-      "last_updated": "21/12/2026 20:48",
-      "affected_streets": "Rua Alto- Arieiro"
-    }
-  ]
+  "last_updated": "2026-12-22T00:11:56.943595",
+  "count": 0,
+  "interruptions": []
 }
