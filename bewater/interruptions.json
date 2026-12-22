@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-22T10:04:41.608978",
-  "count": 1,
+  "last_updated": "2026-12-22T11:04:13.398932",
+  "count": 2,
   "interruptions": [
+    {
+      "id": "9914",
+      "type": "Não Programada",
+      "location": "Rua Chã- Sobral",
+      "start_datetime": "22/12/2026 11:15",
+      "restoration_datetime": "22/12/2026 16:15",
+      "last_updated": "22/12/2026 10:56",
+      "affected_streets": "Rua Chã- Sobral e ruas adjacentes",
+      "discovered_at": "22/12/2026 11:04"
+    },
     {
       "id": "9905",
       "type": "Não Programada",
