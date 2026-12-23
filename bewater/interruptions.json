@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T13:04:29.351766",
+  "last_updated": "2026-12-23T14:04:20.703703",
   "count": 2,
   "interruptions": [
     {
@@ -9,8 +9,7 @@
       "start_datetime": "04/01/2027 09:00",
       "restoration_datetime": "04/01/2027 13:00",
       "last_updated": "23/12/2026 12:16",
-      "affected_streets": "Atouguia; Alvega; São Sebastião",
-      "discovered_at": "23/12/2026 13:04"
+      "affected_streets": "Atouguia; Alvega; São Sebastião"
     },
     {
       "id": "9916",
