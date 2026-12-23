@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T09:05:18.471973",
+  "last_updated": "2026-12-23T10:04:25.342984",
   "count": 1,
   "interruptions": [
     {
@@ -9,8 +9,7 @@
       "start_datetime": "23/12/2026 08:15",
       "restoration_datetime": "23/12/2026 12:15",
       "last_updated": "23/12/2026 08:28",
-      "affected_streets": "Rua Engenheiro Adelino Amaro Costa- Ourém e ruas adjacentes",
-      "discovered_at": "23/12/2026 09:05"
+      "affected_streets": "Rua Engenheiro Adelino Amaro Costa- Ourém e ruas adjacentes"
     }
   ]
 }
