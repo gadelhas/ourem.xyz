@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-23T12:06:49.477701",
+  "last_updated": "2026-12-23T13:04:29.351766",
   "count": 2,
   "interruptions": [
+    {
+      "id": "9917",
+      "type": "Programada",
+      "location": "Atouguia",
+      "start_datetime": "04/01/2027 09:00",
+      "restoration_datetime": "04/01/2027 13:00",
+      "last_updated": "23/12/2026 12:16",
+      "affected_streets": "Atouguia; Alvega; São Sebastião",
+      "discovered_at": "23/12/2026 13:04"
+    },
     {
       "id": "9916",
       "type": "Não Programada",
@@ -9,17 +19,7 @@
       "start_datetime": "23/12/2026 11:10",
       "restoration_datetime": "23/12/2026 16:00",
       "last_updated": "23/12/2026 11:16",
-      "affected_streets": "Rua Indústria- Vilar Prazeres e ruas adjacentes",
-      "discovered_at": "23/12/2026 12:06"
-    },
-    {
-      "id": "9915",
-      "type": "Não Programada",
-      "location": "Rua Engenheiro Adelino Amaro Costa- Ourém",
-      "start_datetime": "23/12/2026 08:15",
-      "restoration_datetime": "23/12/2026 12:15",
-      "last_updated": "23/12/2026 08:28",
-      "affected_streets": "Rua Engenheiro Adelino Amaro Costa- Ourém e ruas adjacentes"
+      "affected_streets": "Rua Indústria- Vilar Prazeres e ruas adjacentes"
     }
   ]
 }
