@@ -639,3 +639,4 @@ id,type,location,start_datetime,restoration_datetime,last_updated,affected_stree
 9916,Não Programada,Rua Indústria- Vilar Prazeres,23/12/2026 11:10,23/12/2026 16:00,23/12/2026 11:16,Rua Indústria- Vilar Prazeres e ruas adjacentes,23/12/2026 12:06
 9917,Programada,Atouguia,04/01/2027 09:00,04/01/2027 13:00,23/12/2026 12:16,Atouguia; Alvega; São Sebastião,23/12/2026 13:04
 9918,Não Programada,Rua Ladeira- Soalheira,27/12/2026 10:00,27/12/2026 13:00,27/12/2026 09:06,Rua Ladeira- Soalheira e ruas adjacentes,27/12/2026 10:04
+9919,Não Programada,Casaria,27/12/2026 12:25,27/12/2026 16:00,27/12/2026 12:16,Casaria,27/12/2026 13:03

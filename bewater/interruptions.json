@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T12:06:27.768581",
+  "last_updated": "2026-12-27T13:03:55.773215",
   "count": 2,
   "interruptions": [
     {
@@ -12,13 +12,14 @@
       "affected_streets": "Atouguia; Alvega; São Sebastião"
     },
     {
-      "id": "9918",
+      "id": "9919",
       "type": "Não Programada",
-      "location": "Rua Ladeira- Soalheira",
-      "start_datetime": "27/12/2026 10:00",
-      "restoration_datetime": "27/12/2026 13:00",
-      "last_updated": "27/12/2026 09:06",
-      "affected_streets": "Rua Ladeira- Soalheira e ruas adjacentes"
+      "location": "Casaria",
+      "start_datetime": "27/12/2026 12:25",
+      "restoration_datetime": "27/12/2026 16:00",
+      "last_updated": "27/12/2026 12:16",
+      "affected_streets": "Casaria",
+      "discovered_at": "27/12/2026 13:03"
     }
   ]
 }
