@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T10:04:30.895138",
+  "last_updated": "2026-12-28T11:04:24.689271",
   "count": 2,
   "interruptions": [
     {
@@ -18,8 +18,7 @@
       "start_datetime": "28/12/2026 09:20",
       "restoration_datetime": "28/12/2026 17:00",
       "last_updated": "28/12/2026 09:47",
-      "affected_streets": "Casal do Monte; Braga; Chã; Arieiro; Barreira das Cortes; Cortes; Vale Ugreiro",
-      "discovered_at": "28/12/2026 10:04"
+      "affected_streets": "Casal do Monte; Braga; Chã; Arieiro; Barreira das Cortes; Cortes; Vale Ugreiro"
     }
   ]
 }
