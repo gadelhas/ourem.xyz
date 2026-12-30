@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30T21:04:25.226975",
-  "count": 2,
+  "last_updated": "2026-12-30T22:04:10.596333",
+  "count": 1,
   "interruptions": [
     {
       "id": "9917",
@@ -10,15 +10,6 @@
       "restoration_datetime": "04/01/2027 13:00",
       "last_updated": "23/12/2026 12:16",
       "affected_streets": "Atouguia; Alvega; São Sebastião"
-    },
-    {
-      "id": "9923",
-      "type": "Não Programada",
-      "location": "Vermoeira",
-      "start_datetime": "30/12/2026 18:30",
-      "restoration_datetime": "30/12/2026 21:30",
-      "last_updated": "30/12/2026 19:01",
-      "affected_streets": "Vermoeira"
     }
   ]
 }
