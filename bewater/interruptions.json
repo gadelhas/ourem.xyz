@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T11:04:02.383440",
-  "count": 3,
+  "last_updated": "2026-12-31T12:06:23.977929",
+  "count": 2,
   "interruptions": [
     {
       "id": "9917",
@@ -19,16 +19,6 @@
       "restoration_datetime": "31/12/2026 13:00",
       "last_updated": "31/12/2026 09:15",
       "affected_streets": "Rua Terra Fria- Zambujal; Rua Malhão- Zambujal e ruas adjacentes"
-    },
-    {
-      "id": "9925",
-      "type": "Não Programada",
-      "location": "Rua Rio Porto- Cavadinha",
-      "start_datetime": "31/12/2026 10:05",
-      "restoration_datetime": "31/12/2026 12:00",
-      "last_updated": "31/12/2026 10:08",
-      "affected_streets": "Rua Rio Porto- Cavadinha e ruas adjacentes",
-      "discovered_at": "31/12/2026 11:04"
     }
   ]
 }
