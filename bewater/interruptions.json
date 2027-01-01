@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T15:04:26.232742",
+  "last_updated": "2027-01-01T16:04:47.911318",
   "count": 2,
   "interruptions": [
     {
@@ -18,8 +18,7 @@
       "start_datetime": "01/01/2027 14:30",
       "restoration_datetime": "01/01/2027 18:00",
       "last_updated": "01/01/2027 14:41",
-      "affected_streets": "Rua Desportos- Areias e ruas adjacentes",
-      "discovered_at": "01/01/2027 15:04"
+      "affected_streets": "Rua Desportos- Areias e ruas adjacentes"
     }
   ]
 }
